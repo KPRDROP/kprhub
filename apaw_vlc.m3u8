@@ -23,3 +23,9 @@ https://live.field59.com/t/1796634000_6d607cd35ec1bc68923aef9a9025c3acf69c6ce4_1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live.field59.com/t/1796655480_f55c41fe469e0cec98fb10cf95e94820a43a4171_1796657460/wapa/wapa1/playlist.m3u8
 
+#EXTINF:-1 tvg-chno="5" tvg-id="WAPADT1.pr" tvg-name="NotiCentro Edición Estelar (WAPA-DT1)" tvg-logo="https://i.imgur.com/m5L6pyj.png" group-title="Live Events",NotiCentro Edición Estelar
+#EXTVLCOPT:http-referrer=https://wapa.tv/
+#EXTVLCOPT:http-origin=https://wapa.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live.field59.com/t/1796673060_d2d1752dd333deb44bd7e6aff1bfe4ba6c648b3c_1796679120/wapa/wapa1/playlist.m3u8
+
