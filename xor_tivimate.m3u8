@@ -99,6 +99,9 @@ https://admin2.formaturamaxi.com.br/nba3.m3u8|referer=https://roxiestreams.info/
 #EXTINF:-1 tvg-chno="33" tvg-id="rs-wwe-smackdown-4ffc49" tvg-name="WWE Smackdown (XOR)" group-title="FIGHTING", WWE Smackdown - (XOR)
 https://admin.formaturamaxi.com.br/wwe.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="34" tvg-id="rs-aew-worlds-end-cfbb78" tvg-name="AEW: Worlds End (XOR)" group-title="FIGHTING", AEW: Worlds End - (XOR)
+#EXTINF:-1 tvg-chno="34" tvg-id="rs-east-vs-west-xxviii-c34917" tvg-name="East vs West XXVIII (XOR)" group-title="FIGHTING", East vs West XXVIII - (XOR)
+https://admin2.formaturamaxi.com.br/ppv.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
+
+#EXTINF:-1 tvg-chno="35" tvg-id="rs-aew-worlds-end-cfbb78" tvg-name="AEW: Worlds End (XOR)" group-title="FIGHTING", AEW: Worlds End - (XOR)
 https://admin2.formaturamaxi.com.br/aew.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
