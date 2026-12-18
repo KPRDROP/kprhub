@@ -54,54 +54,48 @@ https://admin2.formaturamaxi.com.br/main.m3u8|referer=https://roxiestreams.info/
 #EXTINF:-1 tvg-chno="18" tvg-id="rs-portland-trail-blazers-vs-indiana-pacers-f77d87" tvg-name="Portland Trail Blazers vs Indiana Pacers (XOR)" group-title="NBA", Portland Trail Blazers vs Indiana Pacers - (XOR)
 https://admin2.formaturamaxi.com.br/nba.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="19" tvg-id="rs-portland-trail-blazers-vs-indiana-pacers-f77d87" tvg-name="Portland Trail Blazers vs Indiana Pacers (XOR)" group-title="NBA", Portland Trail Blazers vs Indiana Pacers - (XOR)
-https://admin.formaturamaxi.com.br/nba.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-chno="19" tvg-id="rs-dallas-mavericks-vs-philadelphia-76ers-224a7e" tvg-name="Dallas Mavericks vs Philadelphia 76ers (XOR)" group-title="NBA", Dallas Mavericks vs Philadelphia 76ers - (XOR)
+https://admin2.formaturamaxi.com.br/nba2.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="20" tvg-id="rs-dallas-mavericks-vs-philadelphia-76ers-224a7e" tvg-name="Dallas Mavericks vs Philadelphia 76ers (XOR)" group-title="NBA", Dallas Mavericks vs Philadelphia 76ers - (XOR)
-https://tedesco.formaturamaxi.com.br/nba2.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
-
-#EXTINF:-1 tvg-chno="21" tvg-id="rs-st-louis-blues-vs-boston-bruins-fc4ef1" tvg-name="St. Louis Blues vs Boston Bruins (XOR)" group-title="NHL", St. Louis Blues vs Boston Bruins - (XOR)
+#EXTINF:-1 tvg-chno="20" tvg-id="rs-st-louis-blues-vs-boston-bruins-fc4ef1" tvg-name="St. Louis Blues vs Boston Bruins (XOR)" group-title="NHL", St. Louis Blues vs Boston Bruins - (XOR)
 https://admin2.formaturamaxi.com.br/nhl.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="22" tvg-id="rs-calgary-flames-vs-tampa-bay-lightning-067bff" tvg-name="Calgary Flames vs Tampa Bay Lightning (XOR)" group-title="NHL", Calgary Flames vs Tampa Bay Lightning - (XOR)
+#EXTINF:-1 tvg-chno="21" tvg-id="rs-calgary-flames-vs-tampa-bay-lightning-067bff" tvg-name="Calgary Flames vs Tampa Bay Lightning (XOR)" group-title="NHL", Calgary Flames vs Tampa Bay Lightning - (XOR)
 https://admin2.formaturamaxi.com.br/nhl2.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="23" tvg-id="rs-los-angeles-kings-vs-pittsburgh-penguins-b22a05" tvg-name="Los Angeles Kings vs Pittsburgh Penguins (XOR)" group-title="NHL", Los Angeles Kings vs Pittsburgh Penguins - (XOR)
+#EXTINF:-1 tvg-chno="22" tvg-id="rs-los-angeles-kings-vs-pittsburgh-penguins-b22a05" tvg-name="Los Angeles Kings vs Pittsburgh Penguins (XOR)" group-title="NHL", Los Angeles Kings vs Pittsburgh Penguins - (XOR)
 https://admin.formaturamaxi.com.br/nhl3.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="24" tvg-id="rs-detroit-red-wings-vs-washington-capitals-8f2178" tvg-name="Detroit Red Wings vs Washington Capitals (XOR)" group-title="NHL", Detroit Red Wings vs Washington Capitals - (XOR)
+#EXTINF:-1 tvg-chno="23" tvg-id="rs-detroit-red-wings-vs-washington-capitals-8f2178" tvg-name="Detroit Red Wings vs Washington Capitals (XOR)" group-title="NHL", Detroit Red Wings vs Washington Capitals - (XOR)
 https://admin2.formaturamaxi.com.br/nhl4.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="25" tvg-id="rs-seattle-kraken-vs-columbus-blue-jackets-ff2b09" tvg-name="Seattle Kraken vs Columbus Blue Jackets (XOR)" group-title="NHL", Seattle Kraken vs Columbus Blue Jackets - (XOR)
+#EXTINF:-1 tvg-chno="24" tvg-id="rs-seattle-kraken-vs-columbus-blue-jackets-ff2b09" tvg-name="Seattle Kraken vs Columbus Blue Jackets (XOR)" group-title="NHL", Seattle Kraken vs Columbus Blue Jackets - (XOR)
 https://admin2.formaturamaxi.com.br/nhl5.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="26" tvg-id="rs-toronto-maple-leafs-vs-new-jersey-devils-88d963" tvg-name="Toronto Maple Leafs vs New Jersey Devils (XOR)" group-title="NHL", Toronto Maple Leafs vs New Jersey Devils - (XOR)
+#EXTINF:-1 tvg-chno="25" tvg-id="rs-toronto-maple-leafs-vs-new-jersey-devils-88d963" tvg-name="Toronto Maple Leafs vs New Jersey Devils (XOR)" group-title="NHL", Toronto Maple Leafs vs New Jersey Devils - (XOR)
 https://admin2.formaturamaxi.com.br/nhl6.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="27" tvg-id="rs-tna-48b394" tvg-name="TNA (XOR)" group-title="FIGHTING", TNA - (XOR)
+#EXTINF:-1 tvg-chno="26" tvg-id="rs-tna-48b394" tvg-name="TNA (XOR)" group-title="FIGHTING", TNA - (XOR)
 https://admin2.formaturamaxi.com.br/ppv.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="28" tvg-id="rs-dallas-stars-vs-edmonton-oilers-4e05d1" tvg-name="Dallas Stars vs Edmonton Oilers (XOR)" group-title="NHL", Dallas Stars vs Edmonton Oilers - (XOR)
+#EXTINF:-1 tvg-chno="27" tvg-id="rs-dallas-stars-vs-edmonton-oilers-4e05d1" tvg-name="Dallas Stars vs Edmonton Oilers (XOR)" group-title="NHL", Dallas Stars vs Edmonton Oilers - (XOR)
 https://admin2.formaturamaxi.com.br/nhl7.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="29" tvg-id="rs-san-francisco-49ers-vs-los-angeles-charg-d2a352" tvg-name="San Francisco 49ers vs Los Angeles Chargers (XOR)" group-title="NFL", San Francisco 49ers vs Los Angeles Chargers - (XOR)
+#EXTINF:-1 tvg-chno="28" tvg-id="rs-san-francisco-49ers-vs-los-angeles-charg-d2a352" tvg-name="San Francisco 49ers vs Los Angeles Chargers (XOR)" group-title="NFL", San Francisco 49ers vs Los Angeles Chargers - (XOR)
 https://admin2.formaturamaxi.com.br/nfl.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="30" tvg-id="rs-san-francisco-49ers-vs-los-angeles-charg-d2a352" tvg-name="San Francisco 49ers vs Los Angeles Chargers (XOR)" group-title="NFL", San Francisco 49ers vs Los Angeles Chargers - (XOR)
-https://tedesco.formaturamaxi.com.br/nfl.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
-
-#EXTINF:-1 tvg-chno="31" tvg-id="rs-san-francisco-49ers-vs-los-angeles-charg-d2a352" tvg-name="San Francisco 49ers vs Los Angeles Chargers (XOR)" group-title="NFL", San Francisco 49ers vs Los Angeles Chargers - (XOR)
+#EXTINF:-1 tvg-chno="29" tvg-id="rs-san-francisco-49ers-vs-los-angeles-charg-d2a352" tvg-name="San Francisco 49ers vs Los Angeles Chargers (XOR)" group-title="NFL", San Francisco 49ers vs Los Angeles Chargers - (XOR)
 https://admin2.formaturamaxi.com.br/nflalt.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="32" tvg-id="rs-atlanta-hawks-vs-denver-nuggets-a60287" tvg-name="Atlanta Hawks vs Denver Nuggets (XOR)" group-title="NBA", Atlanta Hawks vs Denver Nuggets - (XOR)
+#EXTINF:-1 tvg-chno="30" tvg-id="rs-atlanta-hawks-vs-denver-nuggets-a60287" tvg-name="Atlanta Hawks vs Denver Nuggets (XOR)" group-title="NBA", Atlanta Hawks vs Denver Nuggets - (XOR)
 https://admin2.formaturamaxi.com.br/nba3.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="33" tvg-id="rs-wwe-smackdown-4ffc49" tvg-name="WWE Smackdown (XOR)" group-title="FIGHTING", WWE Smackdown - (XOR)
+#EXTINF:-1 tvg-chno="31" tvg-id="rs-wwe-smackdown-4ffc49" tvg-name="WWE Smackdown (XOR)" group-title="FIGHTING", WWE Smackdown - (XOR)
 https://admin.formaturamaxi.com.br/wwe.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="34" tvg-id="rs-east-vs-west-xxviii-c34917" tvg-name="East vs West XXVIII (XOR)" group-title="FIGHTING", East vs West XXVIII - (XOR)
+#EXTINF:-1 tvg-chno="32" tvg-id="rs-east-vs-west-xxviii-c34917" tvg-name="East vs West XXVIII (XOR)" group-title="FIGHTING", East vs West XXVIII - (XOR)
 https://admin2.formaturamaxi.com.br/ppv.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="35" tvg-id="rs-aew-worlds-end-cfbb78" tvg-name="AEW: Worlds End (XOR)" group-title="FIGHTING", AEW: Worlds End - (XOR)
+#EXTINF:-1 tvg-chno="33" tvg-id="rs-aew-worlds-end-cfbb78" tvg-name="AEW: Worlds End (XOR)" group-title="FIGHTING", AEW: Worlds End - (XOR)
 https://admin2.formaturamaxi.com.br/aew.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
