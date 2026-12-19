@@ -35,3 +35,9 @@ https://live.field59.com/t/1797733800_ba42bb958d62dc764a0a75304e50b1100954c653_1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live.field59.com/t/1797737400_a0edfbcf6392a61b77bc4e4e108cde95a5a86cf4_1797739200/wapa/wapa1/playlist.m3u8
 
+#EXTINF:-1 tvg-chno="7" tvg-id="WAPADT1.pr" tvg-name="NotiCentro al Amanecer (WAPA-DT1)" tvg-logo="https://i.imgur.com/m5L6pyj.png" group-title="Live Events",NotiCentro al Amanecer
+#EXTVLCOPT:http-referrer=https://wapa.tv/
+#EXTVLCOPT:http-origin=https://wapa.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live.field59.com/t/1797767880_e162deb2332a7e092edf9d118d7596fda33b6ecc_1797779700/wapa/wapa1/playlist.m3u8
+
