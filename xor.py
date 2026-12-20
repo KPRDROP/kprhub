@@ -12,7 +12,7 @@ XOR_BASE_URL = os.getenv('xor_base_url')
 
 OUTPUT_FILE = "xor_tivimate.m3u8"
 
-TAG = "XOR"
+TAG = "SHARK"
 
 # Fixed encoded user-agent (as required)
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
