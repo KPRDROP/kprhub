@@ -202,7 +202,7 @@ https://admin2.formaturamaxi.com.br/nhl4.m3u8|referer=https://roxiestreams.info/
 https://admin2.formaturamaxi.com.br/nhl5.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
 #EXTINF:-1 tvg-chno="68" tvg-id="rs-los-angeles-kings-vs-columbus-blue-jacke-6101c8" tvg-name="Los Angeles Kings vs Columbus Blue Jackets (XOR)" group-title="NHL", Los Angeles Kings vs Columbus Blue Jackets - (XOR)
-https://admin.formaturamaxi.com.br/nhl6.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
+https://admin2.formaturamaxi.com.br/nhl6.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
 #EXTINF:-1 tvg-chno="69" tvg-id="rs-montreal-canadiens-vs-minnesota-wild-71ad62" tvg-name="Montreal Canadiens vs Minnesota Wild (XOR)" group-title="NHL", Montreal Canadiens vs Minnesota Wild - (XOR)
 https://admin2.formaturamaxi.com.br/nhl7.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
@@ -222,30 +222,45 @@ https://admin2.formaturamaxi.com.br/nba3.m3u8|referer=https://roxiestreams.info/
 #EXTINF:-1 tvg-chno="74" tvg-id="rs-aew-worlds-end-cfbb78" tvg-name="AEW: Worlds End (XOR)" group-title="FIGHTING", AEW: Worlds End - (XOR)
 https://admin2.formaturamaxi.com.br/aew.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="75" tvg-id="rs-raf-16-chimaev-vs-evans-c51114" tvg-name="RAF 16: Chimaev vs. Evans (XOR)" group-title="FIGHTING", RAF 16: Chimaev vs. Evans - (XOR)
-https://admin2.formaturamaxi.com.br/ncaa4.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-chno="75" tvg-id="rs-aew-worlds-end-cfbb78" tvg-name="AEW: Worlds End (XOR)" group-title="FIGHTING", AEW: Worlds End - (XOR)
+https://admin2.formaturamaxi.com.br/aewalt.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="76" tvg-id="rs-aew-worlds-end-cfbb78" tvg-name="AEW: Worlds End (XOR)" group-title="OTHER", AEW: Worlds End - (XOR)
+#EXTINF:-1 tvg-chno="76" tvg-id="rs-raf-16-chimaev-vs-evans-c51114" tvg-name="RAF 16: Chimaev vs. Evans (XOR)" group-title="FIGHTING", RAF 16: Chimaev vs. Evans - (XOR)
+https://admin.formaturamaxi.com.br/ppv5.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
+
+#EXTINF:-1 tvg-chno="77" tvg-id="rs-raf-16-chimaev-vs-evans-c51114" tvg-name="RAF 16: Chimaev vs. Evans (XOR)" group-title="FIGHTING", RAF 16: Chimaev vs. Evans - (XOR)
+https://admin2.formaturamaxi.com.br/ppv5.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
+
+#EXTINF:-1 tvg-chno="78" tvg-id="rs-aew-worlds-end-cfbb78" tvg-name="AEW: Worlds End (XOR)" group-title="OTHER", AEW: Worlds End - (XOR)
 https://admin2.formaturamaxi.com.br/aew.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="77" tvg-id="rs-raf-16-chimaev-vs-evans-c51114" tvg-name="RAF 16: Chimaev vs. Evans (XOR)" group-title="OTHER", RAF 16: Chimaev vs. Evans - (XOR)
-https://admin2.formaturamaxi.com.br/ncaa4.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-chno="79" tvg-id="rs-aew-worlds-end-cfbb78" tvg-name="AEW: Worlds End (XOR)" group-title="OTHER", AEW: Worlds End - (XOR)
+https://admin2.formaturamaxi.com.br/aewalt.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="78" tvg-id="rs-chicago-bears-vs-buffalo-bills-ba4207" tvg-name="Chicago Bears vs Buffalo Bills (XOR)" group-title="NFL", Chicago Bears vs Buffalo Bills - (XOR)
+#EXTINF:-1 tvg-chno="80" tvg-id="rs-raf-16-chimaev-vs-evans-c51114" tvg-name="RAF 16: Chimaev vs. Evans (XOR)" group-title="OTHER", RAF 16: Chimaev vs. Evans - (XOR)
+https://admin.formaturamaxi.com.br/ppv5.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
+
+#EXTINF:-1 tvg-chno="81" tvg-id="rs-raf-16-chimaev-vs-evans-c51114" tvg-name="RAF 16: Chimaev vs. Evans (XOR)" group-title="OTHER", RAF 16: Chimaev vs. Evans - (XOR)
+https://admin2.formaturamaxi.com.br/ppv5.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
+
+#EXTINF:-1 tvg-chno="82" tvg-id="rs-chicago-bears-vs-buffalo-bills-ba4207" tvg-name="Chicago Bears vs Buffalo Bills (XOR)" group-title="NFL", Chicago Bears vs Buffalo Bills - (XOR)
 https://admin2.formaturamaxi.com.br/nfl2.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="79" tvg-id="rs-chicago-bears-vs-buffalo-bills-ba4207" tvg-name="Chicago Bears vs Buffalo Bills (XOR)" group-title="NFL", Chicago Bears vs Buffalo Bills - (XOR)
+#EXTINF:-1 tvg-chno="83" tvg-id="rs-chicago-bears-vs-buffalo-bills-ba4207" tvg-name="Chicago Bears vs Buffalo Bills (XOR)" group-title="NFL", Chicago Bears vs Buffalo Bills - (XOR)
 https://admin2.formaturamaxi.com.br/nflalt.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="80" tvg-id="rs-los-angeles-lakers-vs-denver-nuggets-5175a6" tvg-name="Los Angeles Lakers vs Denver Nuggets (XOR)" group-title="NBA", Los Angeles Lakers vs Denver Nuggets - (XOR)
+#EXTINF:-1 tvg-chno="84" tvg-id="rs-los-angeles-lakers-vs-denver-nuggets-5175a6" tvg-name="Los Angeles Lakers vs Denver Nuggets (XOR)" group-title="NBA", Los Angeles Lakers vs Denver Nuggets - (XOR)
 https://admin2.formaturamaxi.com.br/nba4.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="81" tvg-id="rs-san-jose-sharks-vs-vancouver-canucks-36c18e" tvg-name="San Jose Sharks vs Vancouver Canucks (XOR)" group-title="NHL", San Jose Sharks vs Vancouver Canucks - (XOR)
+#EXTINF:-1 tvg-chno="85" tvg-id="rs-los-angeles-lakers-vs-denver-nuggets-5175a6" tvg-name="Los Angeles Lakers vs Denver Nuggets (XOR)" group-title="NBA", Los Angeles Lakers vs Denver Nuggets - (XOR)
+https://admin.formaturamaxi.com.br/lakers.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
+
+#EXTINF:-1 tvg-chno="86" tvg-id="rs-san-jose-sharks-vs-vancouver-canucks-36c18e" tvg-name="San Jose Sharks vs Vancouver Canucks (XOR)" group-title="NHL", San Jose Sharks vs Vancouver Canucks - (XOR)
 https://admin2.formaturamaxi.com.br/nhl3.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="82" tvg-id="rs-miller-vs-yoka-the-showdown-ii-1b5dc2" tvg-name="Miller vs. Yoka: The Showdown II (XOR)" group-title="FIGHTING", Miller vs. Yoka: The Showdown II - (XOR)
+#EXTINF:-1 tvg-chno="87" tvg-id="rs-miller-vs-yoka-the-showdown-ii-1b5dc2" tvg-name="Miller vs. Yoka: The Showdown II (XOR)" group-title="FIGHTING", Miller vs. Yoka: The Showdown II - (XOR)
 https://admin2.formaturamaxi.com.br/ppv.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="83" tvg-id="rs-jake-paul-vs-doumbe-639e12" tvg-name="Jake Paul vs. Doumbe (XOR)" group-title="FIGHTING", Jake Paul vs. Doumbe - (XOR)
+#EXTINF:-1 tvg-chno="88" tvg-id="rs-jake-paul-vs-doumbe-639e12" tvg-name="Jake Paul vs. Doumbe (XOR)" group-title="FIGHTING", Jake Paul vs. Doumbe - (XOR)
 https://admin2.formaturamaxi.com.br/ppv.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F111.0.0.0%20Safari%2F537.36
 
